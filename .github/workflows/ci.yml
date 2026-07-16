@@ -19,7 +19,7 @@ jobs:
               uses: actions/checkout@v6
 
             - name: Setup Python
-              uses: actions/setup-python@v5
+              uses: actions/setup-python@v6
               with:
                 python-version: ${{matrix.python}}
             
@@ -35,7 +35,7 @@ jobs:
                 ls -la artifacts
 
             - name: Save the model
-              uses: actions/upload-artifact@v5
+              uses: actions/upload-artifact@v6
               with:
                 name: ml-artifacts-${{matrix.python}}-${{github.run_id}}
                 path: artifacts
